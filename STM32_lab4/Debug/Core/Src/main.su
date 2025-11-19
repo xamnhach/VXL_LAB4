@@ -1,0 +1,11 @@
+main.c:52:6:green	8	static
+main.c:55:6:yellow	8	static
+main.c:58:6:red	8	static
+main.c:61:6:blue	8	static
+main.c:64:6:one	8	static
+main.c:73:5:main	8	static
+main.c:132:6:SystemClock_Config	72	static
+main.c:168:13:MX_TIM2_Init	32	static
+main.c:213:13:MX_GPIO_Init	32	static
+main.c:236:6:HAL_TIM_PeriodElapsedCallback	16	static
+main.c:247:6:Error_Handler	4	static,ignoring_inline_asm
